@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>OMAR</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+            transition: background-color 0.5s, color 0.5s;
+        }
+        img {
+            width: 300px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+        button {
+            margin: 10px;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            border: none;
+            box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+        }
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bienvenue sur la page d’OMAR SEBTI 🚀</h1>
+    <p>Ceci est ta première page web officielle, avec style 😎</p>
+    
+    <!-- Une image du Barça -->
+    <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" 
+         alt="Logo du FC Barcelone">
+
+    <br><br>
+
+    <!-- Trois boutons -->
+    <button onclick="changerFond('blue')">Fond bleu</button>
+    <button onclick="changerFond('green')">Fond vert</button>
+    <button onclick="changerFond('white')">Remettre normal</button>
+
+    <br><br>
+
+    <button onclick="changerTexteRouge()">Texte en rouge</button>
+    <button onclick="changerTexteNoir()">Texte normal</button>
+
+    <script>
+        // Fonction pour changer la couleur du fond
+        function changerFond(couleur) {
+            document.body.style.backgroundColor = couleur;
+        }
+
+        // Fonction pour mettre le texte en rouge
+        function changerTexteRouge() {
+            document.body.style.color = "red";
+        }
+
+        // Fonction pour remettre le texte normal (noir)
+        function changerTexteNoir() {
+            document.body.style.color = "black";
+        }
+    </script>
+</body>
+</html>
